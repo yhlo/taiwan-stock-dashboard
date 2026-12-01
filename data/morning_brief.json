@@ -1,91 +1,101 @@
 {
-  "Date": "20261130",
-  "GeneratedAt": "2026-11-30T10:54:37+08:00",
+  "Date": "20261201",
+  "GeneratedAt": "2026-12-01T17:52:13+08:00",
   "UsMarkets": [
     {
       "Name": "道瓊工業",
-      "Close": 50774.94,
-      "ChangePct": 1.18,
-      "Date": "20261127"
+      "Close": 50823.73,
+      "ChangePct": 0.1,
+      "Date": "20261130"
     },
     {
       "Name": "那斯達克",
-      "Close": 24129.5,
-      "ChangePct": 2.31,
-      "Date": "20261127"
+      "Close": 24479.21,
+      "ChangePct": 1.45,
+      "Date": "20261130"
     },
     {
       "Name": "標普500",
-      "Close": 7297.49,
-      "ChangePct": 1.6,
-      "Date": "20261127"
+      "Close": 7344.73,
+      "ChangePct": 0.65,
+      "Date": "20261130"
     },
     {
       "Name": "費城半導體",
-      "Close": 9186.71,
-      "ChangePct": 4.69,
-      "Date": "20261127"
+      "Close": 9438.71,
+      "ChangePct": 2.74,
+      "Date": "20261130"
     }
   ],
   "Adr": {
-    "Close": 353.34,
-    "ChangePct": 3.21,
-    "Date": "20261127",
-    "FxRate": 32.927,
-    "ImpliedTwd": 2326.9,
-    "TwClose": 2180.0,
-    "TwCloseDate": "20261127",
-    "PremiumPct": 6.74
+    "Close": 365.37,
+    "ChangePct": 3.4,
+    "Date": "20261130",
+    "FxRate": 32.917,
+    "ImpliedTwd": 2405.4,
+    "TwClose": 2280.0,
+    "TwCloseDate": "20261130",
+    "PremiumPct": 5.5
   },
-  "NightSession": null,
+  "NightSession": {
+    "Contract": "202612",
+    "Open": "41305",
+    "High": "41489",
+    "Low": "40906",
+    "Close": 41130.0,
+    "PrevClose": 41282.0,
+    "PrevCloseDate": "20261130",
+    "GapPoints": -152.0,
+    "GapPct": -0.37
+  },
   "Chips": {
     "ForeignFuturesNet": {
-      "Date": "20261127",
-      "Net": -107503,
-      "Change": -1228
+      "Date": "20261130",
+      "Net": -109983,
+      "Change": -2480
     },
     "OptionLevels": {
-      "Resistance": 42000,
-      "ResistanceOI": 12794,
-      "Support": 34000,
-      "SupportOI": 4367,
-      "ActiveMonth": "202611F4"
+      "Resistance": 44300,
+      "ResistanceOI": 13971,
+      "Support": 32400,
+      "SupportOI": 2679,
+      "ActiveMonth": "202612W1"
     },
-    "ChipDate": "20261127",
+    "ChipDate": "20261130",
     "ForeignBuyStreak": [
       {
         "Symbol": "00696B",
         "Name": "富邦美債20年",
         "Streak": 20,
-        "Close": 28.86,
-        "Change": -0.16
+        "Close": 28.69,
+        "Change": -0.17
       },
       {
         "Symbol": "00916",
         "Name": "國泰全球品牌50",
-        "Streak": 17,
-        "Close": 27.64,
-        "Change": 0.14
+        "Streak": 18,
+        "Close": 27.9,
+        "Change": 0.26
       },
       {
         "Symbol": "009805",
         "Name": "台新美國電力基建",
-        "Streak": 13,
-        "Close": 13.87,
-        "Change": 0.11
+        "Streak": 14,
+        "Close": 13.95,
+        "Change": 0.08
       },
       {
         "Symbol": "6124",
         "Name": "業強",
-        "Streak": 13,
-        "Close": 23.65,
-        "Change": -1.05
+        "Streak": 14,
+        "Close": 23.55,
+        "Change": -0.1
       },
       {
         "Symbol": "00931B",
         "Name": "統一美債20年",
-        "Streak": 12,
-        "Close": 13.41,
+        "Streak": 13,
+        "Close": 13.34,
         "Change": -0.07
       }
     ],
@@ -93,69 +103,69 @@
       {
         "Symbol": "6223",
         "Name": "旺矽",
-        "Streak": 17,
-        "Close": 3930.0,
-        "Change": -185.0
+        "Streak": 18,
+        "Close": 4320.0,
+        "Change": 390.0
       },
       {
         "Symbol": "8016",
         "Name": "矽創",
-        "Streak": 15,
-        "Close": 240.5,
-        "Change": -0.5
+        "Streak": 16,
+        "Close": 246.5,
+        "Change": 6.0
       },
       {
         "Symbol": "3665",
         "Name": "貿聯-KY",
-        "Streak": 12,
-        "Close": 1680.0,
-        "Change": -110.0
-      },
-      {
-        "Symbol": "2317",
-        "Name": "鴻海",
-        "Streak": 9,
-        "Close": 219.0,
-        "Change": 2.5
+        "Streak": 13,
+        "Close": 1825.0,
+        "Change": 145.0
       },
       {
         "Symbol": "2412",
         "Name": "中華電",
+        "Streak": 9,
+        "Close": 165.0,
+        "Change": -0.5
+      },
+      {
+        "Symbol": "5269",
+        "Name": "祥碩",
         "Streak": 8,
-        "Close": 165.5,
-        "Change": -1.0
+        "Close": 1150.0,
+        "Change": 30.0
       }
     ],
     "TrustFreshBuys": [
       {
-        "Symbol": "2618",
-        "Name": "長榮航",
-        "Shares": 10074000,
-        "Close": 45.45
+        "Symbol": "2347",
+        "Name": "聯強",
+        "Shares": 3353000,
+        "Close": 73.7
       },
       {
-        "Symbol": "1102",
-        "Name": "亞泥",
-        "Shares": 5684000,
-        "Close": 33.2
+        "Symbol": "0056",
+        "Name": "元大高股息",
+        "Shares": 2426000,
+        "Close": 48.19
       },
       {
-        "Symbol": "1402",
-        "Name": "遠東新",
-        "Shares": 4832000,
-        "Close": 26.35
+        "Symbol": "6278",
+        "Name": "台表科",
+        "Shares": 2145000,
+        "Close": 184.0
       },
       {
-        "Symbol": "2385",
-        "Name": "群光",
-        "Shares": 3622000,
-        "Close": 101.0
+        "Symbol": "00981A",
+        "Name": "主動統一台股增長",
+        "Shares": 800000,
+        "Close": 23.04
       },
       {
-        "Symbol": "3702",
-        "Name": "大聯大",
-        "Shares": 3385000,
-        "Close": 78.7
+        "Symbol": "3033",
+        "Name": "威健",
+        "Shares": 712000,
+        "Close": 35.9
       }
     ]
   },
