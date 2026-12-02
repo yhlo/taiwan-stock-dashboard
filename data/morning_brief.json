@@ -1,29 +1,29 @@
 {
   "Date": "20261203",
-  "GeneratedAt": "2026-12-03T00:43:59+08:00",
+  "GeneratedAt": "2026-12-03T00:59:27+08:00",
   "UsMarkets": [
     {
       "Name": "道瓊工業",
-      "Close": 51299.7,
-      "ChangePct": 0.72,
+      "Close": 51324.29,
+      "ChangePct": 0.76,
       "Date": "20261202"
     },
     {
       "Name": "那斯達克",
-      "Close": 24639.91,
-      "ChangePct": -0.65,
+      "Close": 24657.74,
+      "ChangePct": -0.57,
       "Date": "20261202"
     },
     {
       "Name": "標普500",
-      "Close": 7402.02,
-      "ChangePct": -0.03,
+      "Close": 7405.6,
+      "ChangePct": 0.02,
       "Date": "20261202"
     },
     {
       "Name": "費城半導體",
-      "Close": 9633.25,
-      "ChangePct": -2.53,
+      "Close": 9640.32,
+      "ChangePct": -2.46,
       "Date": "20261202"
     }
   ],
@@ -31,11 +31,11 @@
     "Close": 370.33,
     "ChangePct": -2.11,
     "Date": "20261202",
-    "FxRate": 32.968,
-    "ImpliedTwd": 2441.8,
+    "FxRate": 32.967,
+    "ImpliedTwd": 2441.7,
     "TwClose": 2310.0,
     "TwCloseDate": "20261202",
-    "PremiumPct": 5.71
+    "PremiumPct": 5.7
   },
   "NightSession": null,
   "Chips": {
