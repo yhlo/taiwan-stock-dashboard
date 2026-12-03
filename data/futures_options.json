@@ -4,14 +4,7 @@
     "IsSettlementWeek": false,
     "SettlementDate": null
   },
-  "Options": {
-    "Date": "20261202",
-    "ActiveMonth": "202612W1",
-    "MaxCallStrike": 44300,
-    "MaxCallOI": 17123,
-    "MaxPutStrike": 40000,
-    "MaxPutOI": 5252
-  },
+  "Options": null,
   "FuturesHistory": [
     {
       "Date": "20261202",
