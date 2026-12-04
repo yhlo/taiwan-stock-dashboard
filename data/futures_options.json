@@ -14,6 +14,21 @@
   },
   "FuturesHistory": [
     {
+      "Date": "20261204",
+      "Foreign_Net": 0,
+      "Trust_Net": 0,
+      "Dealer_Net": 0,
+      "Total_Net": 0,
+      "MTX_Foreign_Net": 0,
+      "MTX_Trust_Net": 0,
+      "MTX_Dealer_Net": 0,
+      "MTX_Total_Net": 0,
+      "TMF_Foreign_Net": 0,
+      "TMF_Trust_Net": 0,
+      "TMF_Dealer_Net": 0,
+      "TMF_Total_Net": 0
+    },
+    {
       "Date": "20261203",
       "Foreign_Net": -106688,
       "Trust_Net": 105536,
@@ -297,29 +312,9 @@
       "TMF_Trust_Net": 0,
       "TMF_Dealer_Net": -36515,
       "TMF_Total_Net": -22849
-    },
-    {
-      "Date": "20261106",
-      "Foreign_Net": -99930,
-      "Trust_Net": 90437,
-      "Dealer_Net": 1680,
-      "Total_Net": -7813,
-      "MTX_Foreign_Net": 913,
-      "MTX_Trust_Net": -60,
-      "MTX_Dealer_Net": -6769,
-      "MTX_Total_Net": -5916,
-      "TMF_Foreign_Net": -590,
-      "TMF_Trust_Net": 0,
-      "TMF_Dealer_Net": -44994,
-      "TMF_Total_Net": -45584
     }
   ],
   "IndexHistory": [
-    {
-      "Date": "20261106",
-      "Close": 39701.640625,
-      "Volume": 5813000
-    },
     {
       "Date": "20261109",
       "Close": 41661.69921875,
@@ -414,6 +409,11 @@
       "Date": "20261203",
       "Close": 42043.08984375,
       "Volume": 3821700
+    },
+    {
+      "Date": "20261204",
+      "Close": 40963.4609375,
+      "Volume": null
     }
   ]
 }
