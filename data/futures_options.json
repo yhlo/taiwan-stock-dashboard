@@ -1,32 +1,32 @@
 {
-  "Date": "20261203",
+  "Date": "20261204",
   "Settlement": {
     "IsSettlementWeek": false,
     "SettlementDate": null
   },
   "Options": {
-    "Date": "20261203",
+    "Date": "20261204",
     "ActiveMonth": "202612F1",
-    "MaxCallStrike": 40700,
-    "MaxCallOI": 3607,
-    "MaxPutStrike": 39000,
-    "MaxPutOI": 2701
+    "MaxCallStrike": 43000,
+    "MaxCallOI": 5076,
+    "MaxPutStrike": 41000,
+    "MaxPutOI": 6374
   },
   "FuturesHistory": [
     {
       "Date": "20261204",
-      "Foreign_Net": 0,
-      "Trust_Net": 0,
-      "Dealer_Net": 0,
-      "Total_Net": 0,
-      "MTX_Foreign_Net": 0,
-      "MTX_Trust_Net": 0,
-      "MTX_Dealer_Net": 0,
-      "MTX_Total_Net": 0,
-      "TMF_Foreign_Net": 0,
+      "Foreign_Net": -103586,
+      "Trust_Net": 101523,
+      "Dealer_Net": -1966,
+      "Total_Net": -4029,
+      "MTX_Foreign_Net": 4935,
+      "MTX_Trust_Net": -28,
+      "MTX_Dealer_Net": -769,
+      "MTX_Total_Net": 4138,
+      "TMF_Foreign_Net": 12596,
       "TMF_Trust_Net": 0,
-      "TMF_Dealer_Net": 0,
-      "TMF_Total_Net": 0
+      "TMF_Dealer_Net": -40390,
+      "TMF_Total_Net": -27794
     },
     {
       "Date": "20261203",
@@ -409,11 +409,6 @@
       "Date": "20261203",
       "Close": 42043.08984375,
       "Volume": 3821700
-    },
-    {
-      "Date": "20261204",
-      "Close": 40963.4609375,
-      "Volume": null
     }
   ]
 }
