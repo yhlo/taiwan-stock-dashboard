@@ -1,11 +1,11 @@
 {
-  "UpdatedFor": "20261204",
+  "UpdatedFor": "20261207",
   "Note": "訊號於當日收盤後產生，報酬以次一交易日收盤價計算，未計交易成本。報酬僅涵蓋可取得歷史股價的上市、上櫃個股，Scored 為實際計入檔數。",
   "Summary": {
     "ForeignBuy": {
       "Label": "外資連買",
       "Sessions": 59,
-      "AvgReturn": -0.22,
+      "AvgReturn": -0.28,
       "PositiveSessionRate": 44.1,
       "BestReturn": 4.02,
       "WorstReturn": -4.28
@@ -13,7 +13,7 @@
     "TrustBuy": {
       "Label": "投信連買",
       "Sessions": 59,
-      "AvgReturn": -0.45,
+      "AvgReturn": -0.51,
       "PositiveSessionRate": 44.1,
       "BestReturn": 6.53,
       "WorstReturn": -7.85
@@ -23,118 +23,260 @@
     {
       "Signal": "TrustBuy",
       "Label": "投信連買",
-      "SignalDate": "20261204",
+      "SignalDate": "20261207",
       "EvalDate": null,
       "Stocks": [
         {
           "Symbol": "2006",
           "Name": "東和鋼鐵",
-          "Streak": 11
+          "Streak": 12
         },
         {
           "Symbol": "2886",
           "Name": "兆豐金",
-          "Streak": 11
+          "Streak": 12
         },
         {
           "Symbol": "2301",
           "Name": "光寶科",
-          "Streak": 10
+          "Streak": 11
         },
         {
           "Symbol": "2890",
           "Name": "永豐金",
-          "Streak": 10
+          "Streak": 11
         },
         {
           "Symbol": "2892",
           "Name": "第一金",
-          "Streak": 10
+          "Streak": 11
         },
         {
           "Symbol": "0050",
           "Name": "元大台灣50",
-          "Streak": 8
+          "Streak": 9
         },
         {
           "Symbol": "1560",
           "Name": "中砂",
-          "Streak": 8
+          "Streak": 9
         },
         {
           "Symbol": "2383",
           "Name": "台光電",
-          "Streak": 8
+          "Streak": 9
         },
         {
           "Symbol": "2855",
           "Name": "統一證",
-          "Streak": 8
+          "Streak": 9
         },
         {
-          "Symbol": "3017",
-          "Name": "奇鋐",
-          "Streak": 8
+          "Symbol": "2610",
+          "Name": "華航",
+          "Streak": 7
         }
       ]
     },
     {
       "Signal": "ForeignBuy",
       "Label": "外資連買",
-      "SignalDate": "20261204",
+      "SignalDate": "20261207",
       "EvalDate": null,
       "Stocks": [
         {
           "Symbol": "00720B",
           "Name": "元大投資級公司債",
-          "Streak": 15
-        },
-        {
-          "Symbol": "3623",
-          "Name": "富晶通",
-          "Streak": 14
+          "Streak": 16
         },
         {
           "Symbol": "8499",
           "Name": "鼎炫-KY",
-          "Streak": 13
-        },
-        {
-          "Symbol": "00740B",
-          "Name": "富邦全球投等債",
-          "Streak": 12
+          "Streak": 14
         },
         {
           "Symbol": "00772B",
           "Name": "中信高評級公司債",
-          "Streak": 12
+          "Streak": 13
         },
         {
           "Symbol": "2415",
           "Name": "錩新",
+          "Streak": 13
+        },
+        {
+          "Symbol": "8429",
+          "Name": "金麗-KY",
           "Streak": 12
+        },
+        {
+          "Symbol": "1808",
+          "Name": "潤隆",
+          "Streak": 11
+        },
+        {
+          "Symbol": "3652",
+          "Name": "精聯",
+          "Streak": 11
+        },
+        {
+          "Symbol": "5876",
+          "Name": "上海商銀",
+          "Streak": 11
+        },
+        {
+          "Symbol": "2433",
+          "Name": "互盛電",
+          "Streak": 10
+        },
+        {
+          "Symbol": "2548",
+          "Name": "華固",
+          "Streak": 10
+        }
+      ]
+    },
+    {
+      "Signal": "TrustBuy",
+      "Label": "投信連買",
+      "SignalDate": "20261204",
+      "EvalDate": "20261207",
+      "Stocks": [
+        {
+          "Symbol": "2006",
+          "Name": "東和鋼鐵",
+          "Streak": 11,
+          "Return": -0.24
+        },
+        {
+          "Symbol": "2886",
+          "Name": "兆豐金",
+          "Streak": 11,
+          "Return": -2.21
+        },
+        {
+          "Symbol": "2301",
+          "Name": "光寶科",
+          "Streak": 10,
+          "Return": -5.5
+        },
+        {
+          "Symbol": "2890",
+          "Name": "永豐金",
+          "Streak": 10,
+          "Return": -2.62
+        },
+        {
+          "Symbol": "2892",
+          "Name": "第一金",
+          "Streak": 10,
+          "Return": -4.21
+        },
+        {
+          "Symbol": "0050",
+          "Name": "元大台灣50",
+          "Streak": 8,
+          "Return": -4.93
+        },
+        {
+          "Symbol": "1560",
+          "Name": "中砂",
+          "Streak": 8,
+          "Return": -3.25
+        },
+        {
+          "Symbol": "2383",
+          "Name": "台光電",
+          "Streak": 8,
+          "Return": -9.96
+        },
+        {
+          "Symbol": "2855",
+          "Name": "統一證",
+          "Streak": 8,
+          "Return": -2.31
+        },
+        {
+          "Symbol": "3017",
+          "Name": "奇鋐",
+          "Streak": 8,
+          "Return": -9.98
+        }
+      ],
+      "AvgReturn": -4.52,
+      "WinRate": 0.0,
+      "Scored": 10
+    },
+    {
+      "Signal": "ForeignBuy",
+      "Label": "外資連買",
+      "SignalDate": "20261204",
+      "EvalDate": "20261207",
+      "Stocks": [
+        {
+          "Symbol": "00720B",
+          "Name": "元大投資級公司債",
+          "Streak": 15,
+          "Return": 0.06
+        },
+        {
+          "Symbol": "3623",
+          "Name": "富晶通",
+          "Streak": 14,
+          "Return": -3.67
+        },
+        {
+          "Symbol": "8499",
+          "Name": "鼎炫-KY",
+          "Streak": 13,
+          "Return": -9.79
+        },
+        {
+          "Symbol": "00740B",
+          "Name": "富邦全球投等債",
+          "Streak": 12,
+          "Return": -0.08
+        },
+        {
+          "Symbol": "00772B",
+          "Name": "中信高評級公司債",
+          "Streak": 12,
+          "Return": 0.21
+        },
+        {
+          "Symbol": "2415",
+          "Name": "錩新",
+          "Streak": 12,
+          "Return": -3.64
         },
         {
           "Symbol": "00400A",
           "Name": "主動國泰動能高息",
-          "Streak": 11
+          "Streak": 11,
+          "Return": -7.64
         },
         {
           "Symbol": "2603",
           "Name": "長榮",
-          "Streak": 11
+          "Streak": 11,
+          "Return": -2.44
         },
         {
           "Symbol": "2882",
           "Name": "國泰金",
-          "Streak": 11
+          "Streak": 11,
+          "Return": -2.8
         },
         {
           "Symbol": "4576",
           "Name": "大銀微系統",
-          "Streak": 11
+          "Streak": 11,
+          "Return": -5.27
         }
-      ]
+      ],
+      "AvgReturn": -3.51,
+      "WinRate": 20.0,
+      "Scored": 10
     },
     {
       "Signal": "TrustBuy",
@@ -8369,148 +8511,6 @@
       ],
       "AvgReturn": 0.62,
       "WinRate": 60.0,
-      "Scored": 10
-    },
-    {
-      "Signal": "TrustBuy",
-      "Label": "投信連買",
-      "SignalDate": "20260907",
-      "EvalDate": "20260908",
-      "Stocks": [
-        {
-          "Symbol": "2884",
-          "Name": "玉山金",
-          "Streak": 20,
-          "Return": 4.59
-        },
-        {
-          "Symbol": "2301",
-          "Name": "光寶科",
-          "Streak": 15,
-          "Return": -2.68
-        },
-        {
-          "Symbol": "2618",
-          "Name": "長榮航",
-          "Streak": 10,
-          "Return": 0.83
-        },
-        {
-          "Symbol": "2887",
-          "Name": "台新新光金",
-          "Streak": 10,
-          "Return": 4.14
-        },
-        {
-          "Symbol": "1476",
-          "Name": "儒鴻",
-          "Streak": 7,
-          "Return": -1.96
-        },
-        {
-          "Symbol": "2357",
-          "Name": "華碩",
-          "Streak": 7,
-          "Return": -3.1
-        },
-        {
-          "Symbol": "2379",
-          "Name": "瑞昱",
-          "Streak": 7,
-          "Return": -5.08
-        },
-        {
-          "Symbol": "2382",
-          "Name": "廣達",
-          "Streak": 7,
-          "Return": -5.61
-        },
-        {
-          "Symbol": "2542",
-          "Name": "興富發",
-          "Streak": 7,
-          "Return": -0.62
-        },
-        {
-          "Symbol": "2891",
-          "Name": "中信金",
-          "Streak": 7,
-          "Return": 1.19
-        }
-      ],
-      "AvgReturn": -0.83,
-      "WinRate": 40.0,
-      "Scored": 10
-    },
-    {
-      "Signal": "ForeignBuy",
-      "Label": "外資連買",
-      "SignalDate": "20260907",
-      "EvalDate": "20260908",
-      "Stocks": [
-        {
-          "Symbol": "00900",
-          "Name": "富邦特選高股息30",
-          "Streak": 20,
-          "Return": -0.26
-        },
-        {
-          "Symbol": "1524",
-          "Name": "耿鼎",
-          "Streak": 20,
-          "Return": -0.56
-        },
-        {
-          "Symbol": "3037",
-          "Name": "欣興",
-          "Streak": 20,
-          "Return": 0.53
-        },
-        {
-          "Symbol": "5213",
-          "Name": "亞昕",
-          "Streak": 20,
-          "Return": 1.44
-        },
-        {
-          "Symbol": "5903",
-          "Name": "全家",
-          "Streak": 20,
-          "Return": 0.0
-        },
-        {
-          "Symbol": "6263",
-          "Name": "普萊德",
-          "Streak": 19,
-          "Return": -6.45
-        },
-        {
-          "Symbol": "2886",
-          "Name": "兆豐金",
-          "Streak": 18,
-          "Return": 0.8
-        },
-        {
-          "Symbol": "00955",
-          "Name": "中信日本商社",
-          "Streak": 17,
-          "Return": 1.53
-        },
-        {
-          "Symbol": "3045",
-          "Name": "台灣大",
-          "Streak": 16,
-          "Return": 0.85
-        },
-        {
-          "Symbol": "5403",
-          "Name": "中菲",
-          "Streak": 16,
-          "Return": -1.17
-        }
-      ],
-      "AvgReturn": -0.33,
-      "WinRate": 50.0,
       "Scored": 10
     }
   ]
