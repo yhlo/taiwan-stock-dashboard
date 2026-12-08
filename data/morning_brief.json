@@ -1,6 +1,6 @@
 {
   "Date": "20261208",
-  "GeneratedAt": "2026-12-08T15:03:23+08:00",
+  "GeneratedAt": "2026-12-08T15:15:29+08:00",
   "UsMarkets": [
     {
       "Name": "道瓊工業",
@@ -31,11 +31,11 @@
     "Close": 340.8,
     "ChangePct": -4.91,
     "Date": "20261207",
-    "FxRate": 32.975,
-    "ImpliedTwd": 2247.6,
+    "FxRate": 32.969,
+    "ImpliedTwd": 2247.2,
     "TwClose": 2140.0,
     "TwCloseDate": "20261207",
-    "PremiumPct": 5.03
+    "PremiumPct": 5.01
   },
   "NightSession": {
     "Contract": "202612",
