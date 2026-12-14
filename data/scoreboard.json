@@ -1,11 +1,11 @@
 {
-  "UpdatedFor": "20261211",
+  "UpdatedFor": "20261214",
   "Note": "訊號於當日收盤後產生，報酬以次一交易日收盤價計算，未計交易成本。報酬僅涵蓋可取得歷史股價的上市、上櫃個股，Scored 為實際計入檔數。",
   "Summary": {
     "ForeignBuy": {
       "Label": "外資連買",
       "Sessions": 59,
-      "AvgReturn": -0.24,
+      "AvgReturn": -0.23,
       "PositiveSessionRate": 47.5,
       "BestReturn": 4.02,
       "WorstReturn": -4.28
@@ -13,8 +13,8 @@
     "TrustBuy": {
       "Label": "投信連買",
       "Sessions": 59,
-      "AvgReturn": -0.59,
-      "PositiveSessionRate": 42.4,
+      "AvgReturn": -0.56,
+      "PositiveSessionRate": 44.1,
       "BestReturn": 6.53,
       "WorstReturn": -7.85
     }
@@ -23,118 +23,260 @@
     {
       "Signal": "TrustBuy",
       "Label": "投信連買",
-      "SignalDate": "20261211",
+      "SignalDate": "20261214",
       "EvalDate": null,
       "Stocks": [
         {
           "Symbol": "2892",
           "Name": "第一金",
-          "Streak": 15
+          "Streak": 16
         },
         {
           "Symbol": "0050",
           "Name": "元大台灣50",
-          "Streak": 13
+          "Streak": 14
         },
         {
           "Symbol": "3661",
           "Name": "世芯-KY",
-          "Streak": 10
+          "Streak": 11
         },
         {
           "Symbol": "8112",
           "Name": "至上",
-          "Streak": 9
+          "Streak": 10
         },
         {
           "Symbol": "2395",
           "Name": "研華",
-          "Streak": 8
+          "Streak": 9
         },
         {
           "Symbol": "2474",
           "Name": "可成",
-          "Streak": 8
+          "Streak": 9
         },
         {
           "Symbol": "2883",
           "Name": "凱基金",
-          "Streak": 8
+          "Streak": 9
         },
         {
           "Symbol": "2049",
           "Name": "上銀",
-          "Streak": 7
+          "Streak": 8
         },
         {
           "Symbol": "2603",
           "Name": "長榮",
-          "Streak": 7
+          "Streak": 8
         },
         {
           "Symbol": "2881",
           "Name": "富邦金",
-          "Streak": 7
+          "Streak": 8
         }
       ]
     },
     {
       "Signal": "ForeignBuy",
       "Label": "外資連買",
-      "SignalDate": "20261211",
+      "SignalDate": "20261214",
       "EvalDate": null,
       "Stocks": [
         {
           "Symbol": "00772B",
           "Name": "中信高評級公司債",
-          "Streak": 17
-        },
-        {
-          "Symbol": "5876",
-          "Name": "上海商銀",
-          "Streak": 15
+          "Streak": 18
         },
         {
           "Symbol": "2548",
           "Name": "華固",
-          "Streak": 14
+          "Streak": 15
         },
         {
           "Symbol": "00653L",
           "Name": "富邦印度正2",
-          "Streak": 13
+          "Streak": 14
         },
         {
           "Symbol": "6146",
           "Name": "耕興",
-          "Streak": 13
+          "Streak": 14
         },
         {
           "Symbol": "9933",
           "Name": "中鼎",
-          "Streak": 13
-        },
-        {
-          "Symbol": "3128",
-          "Name": "昇銳",
-          "Streak": 12
+          "Streak": 14
         },
         {
           "Symbol": "4549",
           "Name": "桓達",
-          "Streak": 12
-        },
-        {
-          "Symbol": "6248",
-          "Name": "沛波",
-          "Streak": 12
+          "Streak": 13
         },
         {
           "Symbol": "8489",
           "Name": "三貝德",
+          "Streak": 13
+        },
+        {
+          "Symbol": "3577",
+          "Name": "泓格",
           "Streak": 12
+        },
+        {
+          "Symbol": "00969B",
+          "Name": "元大零息超長美債",
+          "Streak": 11
+        },
+        {
+          "Symbol": "3227",
+          "Name": "原相",
+          "Streak": 11
         }
       ]
+    },
+    {
+      "Signal": "TrustBuy",
+      "Label": "投信連買",
+      "SignalDate": "20261211",
+      "EvalDate": "20261214",
+      "Stocks": [
+        {
+          "Symbol": "2892",
+          "Name": "第一金",
+          "Streak": 15,
+          "Return": -0.56
+        },
+        {
+          "Symbol": "0050",
+          "Name": "元大台灣50",
+          "Streak": 13,
+          "Return": 1.04
+        },
+        {
+          "Symbol": "3661",
+          "Name": "世芯-KY",
+          "Streak": 10,
+          "Return": 7.3
+        },
+        {
+          "Symbol": "8112",
+          "Name": "至上",
+          "Streak": 9,
+          "Return": -0.67
+        },
+        {
+          "Symbol": "2395",
+          "Name": "研華",
+          "Streak": 8,
+          "Return": 4.16
+        },
+        {
+          "Symbol": "2474",
+          "Name": "可成",
+          "Streak": 8,
+          "Return": 0.0
+        },
+        {
+          "Symbol": "2883",
+          "Name": "凱基金",
+          "Streak": 8,
+          "Return": -1.06
+        },
+        {
+          "Symbol": "2049",
+          "Name": "上銀",
+          "Streak": 7,
+          "Return": -1.22
+        },
+        {
+          "Symbol": "2603",
+          "Name": "長榮",
+          "Streak": 7,
+          "Return": 0.0
+        },
+        {
+          "Symbol": "2881",
+          "Name": "富邦金",
+          "Streak": 7,
+          "Return": 1.69
+        }
+      ],
+      "AvgReturn": 1.07,
+      "WinRate": 40.0,
+      "Scored": 10
+    },
+    {
+      "Signal": "ForeignBuy",
+      "Label": "外資連買",
+      "SignalDate": "20261211",
+      "EvalDate": "20261214",
+      "Stocks": [
+        {
+          "Symbol": "00772B",
+          "Name": "中信高評級公司債",
+          "Streak": 17,
+          "Return": -0.12
+        },
+        {
+          "Symbol": "5876",
+          "Name": "上海商銀",
+          "Streak": 15,
+          "Return": -0.59
+        },
+        {
+          "Symbol": "2548",
+          "Name": "華固",
+          "Streak": 14,
+          "Return": -0.3
+        },
+        {
+          "Symbol": "00653L",
+          "Name": "富邦印度正2",
+          "Streak": 13,
+          "Return": 1.74
+        },
+        {
+          "Symbol": "6146",
+          "Name": "耕興",
+          "Streak": 13,
+          "Return": -1.98
+        },
+        {
+          "Symbol": "9933",
+          "Name": "中鼎",
+          "Streak": 13,
+          "Return": -6.79
+        },
+        {
+          "Symbol": "3128",
+          "Name": "昇銳",
+          "Streak": 12,
+          "Return": -0.66
+        },
+        {
+          "Symbol": "4549",
+          "Name": "桓達",
+          "Streak": 12,
+          "Return": 2.74
+        },
+        {
+          "Symbol": "6248",
+          "Name": "沛波",
+          "Streak": 12,
+          "Return": 0.0
+        },
+        {
+          "Symbol": "8489",
+          "Name": "三貝德",
+          "Streak": 12,
+          "Return": -0.24
+        }
+      ],
+      "AvgReturn": -0.62,
+      "WinRate": 20.0,
+      "Scored": 10
     },
     {
       "Signal": "TrustBuy",
@@ -8369,148 +8511,6 @@
       ],
       "AvgReturn": 0.42,
       "WinRate": 70.0,
-      "Scored": 10
-    },
-    {
-      "Signal": "TrustBuy",
-      "Label": "投信連買",
-      "SignalDate": "20260914",
-      "EvalDate": "20260915",
-      "Stocks": [
-        {
-          "Symbol": "2884",
-          "Name": "玉山金",
-          "Streak": 20,
-          "Return": -1.51
-        },
-        {
-          "Symbol": "2887",
-          "Name": "台新新光金",
-          "Streak": 15,
-          "Return": -0.34
-        },
-        {
-          "Symbol": "1476",
-          "Name": "儒鴻",
-          "Streak": 12,
-          "Return": -1.04
-        },
-        {
-          "Symbol": "2542",
-          "Name": "興富發",
-          "Streak": 12,
-          "Return": -0.98
-        },
-        {
-          "Symbol": "2891",
-          "Name": "中信金",
-          "Streak": 12,
-          "Return": 2.35
-        },
-        {
-          "Symbol": "1802",
-          "Name": "台玻",
-          "Streak": 11,
-          "Return": -3.11
-        },
-        {
-          "Symbol": "2353",
-          "Name": "宏碁",
-          "Streak": 11,
-          "Return": -1.59
-        },
-        {
-          "Symbol": "2633",
-          "Name": "台灣高鐵",
-          "Streak": 11,
-          "Return": -0.58
-        },
-        {
-          "Symbol": "4938",
-          "Name": "和碩",
-          "Streak": 11,
-          "Return": -2.11
-        },
-        {
-          "Symbol": "6121",
-          "Name": "新普",
-          "Streak": 11,
-          "Return": -1.58
-        }
-      ],
-      "AvgReturn": -1.05,
-      "WinRate": 10.0,
-      "Scored": 10
-    },
-    {
-      "Signal": "ForeignBuy",
-      "Label": "外資連買",
-      "SignalDate": "20260914",
-      "EvalDate": "20260915",
-      "Stocks": [
-        {
-          "Symbol": "00900",
-          "Name": "富邦特選高股息30",
-          "Streak": 20,
-          "Return": -0.36
-        },
-        {
-          "Symbol": "3045",
-          "Name": "台灣大",
-          "Streak": 20,
-          "Return": 2.06
-        },
-        {
-          "Symbol": "5403",
-          "Name": "中菲",
-          "Streak": 20,
-          "Return": -0.11
-        },
-        {
-          "Symbol": "9919",
-          "Name": "康那香",
-          "Streak": 20,
-          "Return": -0.36
-        },
-        {
-          "Symbol": "5880",
-          "Name": "合庫金",
-          "Streak": 17,
-          "Return": -1.64
-        },
-        {
-          "Symbol": "2880",
-          "Name": "華南金",
-          "Streak": 13,
-          "Return": 1.3
-        },
-        {
-          "Symbol": "6805",
-          "Name": "富世達",
-          "Streak": 12,
-          "Return": -6.47
-        },
-        {
-          "Symbol": "2247",
-          "Name": "汎德永業",
-          "Streak": 11,
-          "Return": 0.0
-        },
-        {
-          "Symbol": "5245",
-          "Name": "智晶",
-          "Streak": 11,
-          "Return": -3.22
-        },
-        {
-          "Symbol": "00836B",
-          "Name": "永豐10年A公司債",
-          "Streak": 10,
-          "Return": 0.07
-        }
-      ],
-      "AvgReturn": -0.87,
-      "WinRate": 30.0,
       "Scored": 10
     }
   ]
