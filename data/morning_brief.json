@@ -1,41 +1,41 @@
 {
   "Date": "20261215",
-  "GeneratedAt": "2026-12-15T23:21:18+08:00",
+  "GeneratedAt": "2026-12-15T23:38:55+08:00",
   "UsMarkets": [
     {
       "Name": "道瓊工業",
-      "Close": 48231.79,
-      "ChangePct": -0.55,
+      "Close": 48116.14,
+      "ChangePct": -0.79,
       "Date": "20261215"
     },
     {
       "Name": "那斯達克",
-      "Close": 23394.46,
-      "ChangePct": 0.37,
+      "Close": 23302.04,
+      "ChangePct": -0.03,
       "Date": "20261215"
     },
     {
       "Name": "標普500",
-      "Close": 6974.53,
-      "ChangePct": -0.14,
+      "Close": 6956.28,
+      "ChangePct": -0.41,
       "Date": "20261215"
     },
     {
       "Name": "費城半導體",
-      "Close": 8965.98,
-      "ChangePct": 0.9,
+      "Close": 8926.28,
+      "ChangePct": 0.45,
       "Date": "20261215"
     }
   ],
   "Adr": {
-    "Close": 320.33,
-    "ChangePct": -0.89,
+    "Close": 318.9,
+    "ChangePct": -1.33,
     "Date": "20261215",
-    "FxRate": 33.101,
-    "ImpliedTwd": 2120.6,
+    "FxRate": 33.1,
+    "ImpliedTwd": 2111.1,
     "TwClose": 2050.0,
     "TwCloseDate": "20261214",
-    "PremiumPct": 3.45
+    "PremiumPct": 2.98
   },
   "NightSession": {
     "Contract": "202612",
