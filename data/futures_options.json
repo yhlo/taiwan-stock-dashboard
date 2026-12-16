@@ -1,18 +1,33 @@
 {
-  "Date": "20261214",
+  "Date": "20261215",
   "Settlement": {
     "IsSettlementWeek": true,
     "SettlementDate": "2026/12/16"
   },
   "Options": {
-    "Date": "20261214",
+    "Date": "20261215",
     "ActiveMonth": "202612",
-    "MaxCallStrike": 36500,
-    "MaxCallOI": 5487,
+    "MaxCallStrike": 36600,
+    "MaxCallOI": 6546,
     "MaxPutStrike": 28000,
-    "MaxPutOI": 6436
+    "MaxPutOI": 6394
   },
   "FuturesHistory": [
+    {
+      "Date": "20261215",
+      "Foreign_Net": -93429,
+      "Trust_Net": 92265,
+      "Dealer_Net": 375,
+      "Total_Net": -789,
+      "MTX_Foreign_Net": 774,
+      "MTX_Trust_Net": -64,
+      "MTX_Dealer_Net": 414,
+      "MTX_Total_Net": 1124,
+      "TMF_Foreign_Net": 7867,
+      "TMF_Trust_Net": 0,
+      "TMF_Dealer_Net": -55648,
+      "TMF_Total_Net": -47781
+    },
     {
       "Date": "20261214",
       "Foreign_Net": -91932,
@@ -297,29 +312,9 @@
       "TMF_Trust_Net": 0,
       "TMF_Dealer_Net": -35691,
       "TMF_Total_Net": -38201
-    },
-    {
-      "Date": "20261117",
-      "Foreign_Net": -97896,
-      "Trust_Net": 91226,
-      "Dealer_Net": -436,
-      "Total_Net": -7106,
-      "MTX_Foreign_Net": 1327,
-      "MTX_Trust_Net": -54,
-      "MTX_Dealer_Net": -4302,
-      "MTX_Total_Net": -3029,
-      "TMF_Foreign_Net": 2068,
-      "TMF_Trust_Net": 0,
-      "TMF_Dealer_Net": -36481,
-      "TMF_Total_Net": -34413
     }
   ],
   "IndexHistory": [
-    {
-      "Date": "20261117",
-      "Close": 40092.109375,
-      "Volume": 4545600
-    },
     {
       "Date": "20261118",
       "Close": 40194.91015625,
