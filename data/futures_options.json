@@ -1,18 +1,33 @@
 {
-  "Date": "20261216",
+  "Date": "20261217",
   "Settlement": {
-    "IsSettlementWeek": true,
-    "SettlementDate": "2026/12/16"
+    "IsSettlementWeek": false,
+    "SettlementDate": null
   },
   "Options": {
-    "Date": "20261216",
-    "ActiveMonth": "202612",
-    "MaxCallStrike": 36600,
-    "MaxCallOI": 6744,
-    "MaxPutStrike": 28000,
-    "MaxPutOI": 6019
+    "Date": "20261217",
+    "ActiveMonth": "202612F3",
+    "MaxCallStrike": 40500,
+    "MaxCallOI": 5770,
+    "MaxPutStrike": 35000,
+    "MaxPutOI": 2659
   },
   "FuturesHistory": [
+    {
+      "Date": "20261217",
+      "Foreign_Net": -101935,
+      "Trust_Net": 99776,
+      "Dealer_Net": -1155,
+      "Total_Net": -3314,
+      "MTX_Foreign_Net": 373,
+      "MTX_Trust_Net": -36,
+      "MTX_Dealer_Net": -5204,
+      "MTX_Total_Net": -4867,
+      "TMF_Foreign_Net": 11053,
+      "TMF_Trust_Net": 0,
+      "TMF_Dealer_Net": -20424,
+      "TMF_Total_Net": -9371
+    },
     {
       "Date": "20261216",
       "Foreign_Net": -99571,
@@ -297,29 +312,9 @@
       "TMF_Trust_Net": 0,
       "TMF_Dealer_Net": -38733,
       "TMF_Total_Net": -47192
-    },
-    {
-      "Date": "20261119",
-      "Foreign_Net": -99219,
-      "Trust_Net": 91791,
-      "Dealer_Net": -1455,
-      "Total_Net": -8883,
-      "MTX_Foreign_Net": 2135,
-      "MTX_Trust_Net": -48,
-      "MTX_Dealer_Net": -4061,
-      "MTX_Total_Net": -1974,
-      "TMF_Foreign_Net": -6374,
-      "TMF_Trust_Net": 0,
-      "TMF_Dealer_Net": -44125,
-      "TMF_Total_Net": -50499
     }
   ],
   "IndexHistory": [
-    {
-      "Date": "20261119",
-      "Close": 38426.890625,
-      "Volume": 4766300
-    },
     {
       "Date": "20261120",
       "Close": 36033.2890625,
@@ -409,6 +404,16 @@
       "Date": "20261215",
       "Close": 36102.05859375,
       "Volume": 3210000
+    },
+    {
+      "Date": "20261216",
+      "Close": 36866.51953125,
+      "Volume": 4723000
+    },
+    {
+      "Date": "20261217",
+      "Close": 38267.23046875,
+      "Volume": null
     }
   ]
 }
