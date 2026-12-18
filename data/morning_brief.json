@@ -1,6 +1,6 @@
 {
   "Date": "20261218",
-  "GeneratedAt": "2026-12-18T08:24:55+08:00",
+  "GeneratedAt": "2026-12-18T08:57:22+08:00",
   "UsMarkets": [
     {
       "Name": "道瓊工業",
@@ -31,23 +31,13 @@
     "Close": 357.07,
     "ChangePct": 7.1,
     "Date": "20261217",
-    "FxRate": 33.064,
-    "ImpliedTwd": 2361.2,
+    "FxRate": 33.054,
+    "ImpliedTwd": 2360.5,
     "TwClose": 2090.0,
     "TwCloseDate": "20261217",
-    "PremiumPct": 12.98
+    "PremiumPct": 12.94
   },
-  "NightSession": {
-    "Contract": "202701",
-    "Open": "38535",
-    "High": "40111",
-    "Low": "38533",
-    "Close": 40075.0,
-    "PrevClose": 38529.0,
-    "PrevCloseDate": "20261217",
-    "GapPoints": 1546.0,
-    "GapPct": 4.01
-  },
+  "NightSession": null,
   "Chips": {
     "ForeignFuturesNet": {
       "Date": "20261217",
