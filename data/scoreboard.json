@@ -1,11 +1,11 @@
 {
-  "UpdatedFor": "20261221",
+  "UpdatedFor": "20261222",
   "Note": "訊號於當日收盤後產生，報酬以次一交易日收盤價計算，未計交易成本。報酬僅涵蓋可取得歷史股價的上市、上櫃個股，Scored 為實際計入檔數。",
   "Summary": {
     "ForeignBuy": {
       "Label": "外資連買",
       "Sessions": 59,
-      "AvgReturn": -0.16,
+      "AvgReturn": -0.18,
       "PositiveSessionRate": 47.5,
       "BestReturn": 4.02,
       "WorstReturn": -4.28
@@ -13,8 +13,8 @@
     "TrustBuy": {
       "Label": "投信連買",
       "Sessions": 59,
-      "AvgReturn": -0.37,
-      "PositiveSessionRate": 45.8,
+      "AvgReturn": -0.33,
+      "PositiveSessionRate": 47.5,
       "BestReturn": 6.53,
       "WorstReturn": -7.85
     }
@@ -23,118 +23,260 @@
     {
       "Signal": "TrustBuy",
       "Label": "投信連買",
-      "SignalDate": "20261221",
+      "SignalDate": "20261222",
       "EvalDate": null,
       "Stocks": [
         {
           "Symbol": "3661",
           "Name": "世芯-KY",
-          "Streak": 16
+          "Streak": 17
         },
         {
           "Symbol": "8112",
           "Name": "至上",
-          "Streak": 15
-        },
-        {
-          "Symbol": "2395",
-          "Name": "研華",
-          "Streak": 14
+          "Streak": 16
         },
         {
           "Symbol": "2049",
           "Name": "上銀",
-          "Streak": 13
+          "Streak": 14
         },
         {
           "Symbol": "3260",
           "Name": "威剛",
-          "Streak": 13
+          "Streak": 14
         },
         {
           "Symbol": "6446",
           "Name": "藥華藥",
-          "Streak": 12
+          "Streak": 13
         },
         {
           "Symbol": "6285",
           "Name": "啟碁",
-          "Streak": 11
+          "Streak": 12
         },
         {
           "Symbol": "2382",
           "Name": "廣達",
-          "Streak": 10
+          "Streak": 11
         },
         {
           "Symbol": "2451",
           "Name": "創見",
-          "Streak": 9
+          "Streak": 10
         },
         {
           "Symbol": "2606",
           "Name": "裕民",
-          "Streak": 9
+          "Streak": 10
+        },
+        {
+          "Symbol": "3702",
+          "Name": "大聯大",
+          "Streak": 10
         }
       ]
     },
     {
       "Signal": "ForeignBuy",
       "Label": "外資連買",
-      "SignalDate": "20261221",
+      "SignalDate": "20261222",
       "EvalDate": null,
       "Stocks": [
         {
           "Symbol": "6146",
           "Name": "耕興",
-          "Streak": 19
-        },
-        {
-          "Symbol": "8489",
-          "Name": "三貝德",
-          "Streak": 18
+          "Streak": 20
         },
         {
           "Symbol": "6579",
           "Name": "研揚",
-          "Streak": 15
+          "Streak": 16
         },
         {
           "Symbol": "1256",
           "Name": "鮮活果汁-KY",
-          "Streak": 14
-        },
-        {
-          "Symbol": "1522",
-          "Name": "堤維西",
-          "Streak": 14
-        },
-        {
-          "Symbol": "7869",
-          "Name": "宏于電機",
-          "Streak": 13
+          "Streak": 15
         },
         {
           "Symbol": "8436",
           "Name": "大江",
-          "Streak": 13
-        },
-        {
-          "Symbol": "00886",
-          "Name": "永豐美國科技",
-          "Streak": 11
+          "Streak": 14
         },
         {
           "Symbol": "1215",
           "Name": "卜蜂",
-          "Streak": 11
+          "Streak": 12
         },
         {
           "Symbol": "2912",
           "Name": "統一超",
-          "Streak": 11
+          "Streak": 12
+        },
+        {
+          "Symbol": "3293",
+          "Name": "鈊象",
+          "Streak": 12
+        },
+        {
+          "Symbol": "3413",
+          "Name": "京鼎",
+          "Streak": 12
+        },
+        {
+          "Symbol": "6118",
+          "Name": "建達",
+          "Streak": 12
+        },
+        {
+          "Symbol": "6712",
+          "Name": "長聖",
+          "Streak": 12
         }
       ]
+    },
+    {
+      "Signal": "TrustBuy",
+      "Label": "投信連買",
+      "SignalDate": "20261221",
+      "EvalDate": "20261222",
+      "Stocks": [
+        {
+          "Symbol": "3661",
+          "Name": "世芯-KY",
+          "Streak": 16,
+          "Return": -0.64
+        },
+        {
+          "Symbol": "8112",
+          "Name": "至上",
+          "Streak": 15,
+          "Return": 0.51
+        },
+        {
+          "Symbol": "2395",
+          "Name": "研華",
+          "Streak": 14,
+          "Return": -4.1
+        },
+        {
+          "Symbol": "2049",
+          "Name": "上銀",
+          "Streak": 13,
+          "Return": 7.45
+        },
+        {
+          "Symbol": "3260",
+          "Name": "威剛",
+          "Streak": 13,
+          "Return": 3.79
+        },
+        {
+          "Symbol": "6446",
+          "Name": "藥華藥",
+          "Streak": 12,
+          "Return": 2.71
+        },
+        {
+          "Symbol": "6285",
+          "Name": "啟碁",
+          "Streak": 11,
+          "Return": 0.9
+        },
+        {
+          "Symbol": "2382",
+          "Name": "廣達",
+          "Streak": 10,
+          "Return": 0.35
+        },
+        {
+          "Symbol": "2451",
+          "Name": "創見",
+          "Streak": 9,
+          "Return": 2.5
+        },
+        {
+          "Symbol": "2606",
+          "Name": "裕民",
+          "Streak": 9,
+          "Return": 0.0
+        }
+      ],
+      "AvgReturn": 1.35,
+      "WinRate": 70.0,
+      "Scored": 10
+    },
+    {
+      "Signal": "ForeignBuy",
+      "Label": "外資連買",
+      "SignalDate": "20261221",
+      "EvalDate": "20261222",
+      "Stocks": [
+        {
+          "Symbol": "6146",
+          "Name": "耕興",
+          "Streak": 19,
+          "Return": 0.94
+        },
+        {
+          "Symbol": "8489",
+          "Name": "三貝德",
+          "Streak": 18,
+          "Return": 1.7
+        },
+        {
+          "Symbol": "6579",
+          "Name": "研揚",
+          "Streak": 15,
+          "Return": 1.5
+        },
+        {
+          "Symbol": "1256",
+          "Name": "鮮活果汁-KY",
+          "Streak": 14,
+          "Return": 0.0
+        },
+        {
+          "Symbol": "1522",
+          "Name": "堤維西",
+          "Streak": 14,
+          "Return": 1.59
+        },
+        {
+          "Symbol": "7869",
+          "Name": "宏于電機",
+          "Streak": 13,
+          "Return": -1.19
+        },
+        {
+          "Symbol": "8436",
+          "Name": "大江",
+          "Streak": 13,
+          "Return": 1.08
+        },
+        {
+          "Symbol": "00886",
+          "Name": "永豐美國科技",
+          "Streak": 11,
+          "Return": 0.08
+        },
+        {
+          "Symbol": "1215",
+          "Name": "卜蜂",
+          "Streak": 11,
+          "Return": 2.87
+        },
+        {
+          "Symbol": "2912",
+          "Name": "統一超",
+          "Streak": 11,
+          "Return": -0.5
+        }
+      ],
+      "AvgReturn": 0.81,
+      "WinRate": 70.0,
+      "Scored": 10
     },
     {
       "Signal": "TrustBuy",
@@ -8368,148 +8510,6 @@
       ],
       "AvgReturn": -0.6,
       "WinRate": 20.0,
-      "Scored": 10
-    },
-    {
-      "Signal": "TrustBuy",
-      "Label": "投信連買",
-      "SignalDate": "20260922",
-      "EvalDate": "20260923",
-      "Stocks": [
-        {
-          "Symbol": "2884",
-          "Name": "玉山金",
-          "Streak": 20,
-          "Return": -0.98
-        },
-        {
-          "Symbol": "2542",
-          "Name": "興富發",
-          "Streak": 18,
-          "Return": -12.98
-        },
-        {
-          "Symbol": "2353",
-          "Name": "宏碁",
-          "Streak": 17,
-          "Return": 0.48
-        },
-        {
-          "Symbol": "2633",
-          "Name": "台灣高鐵",
-          "Streak": 17,
-          "Return": 0.0
-        },
-        {
-          "Symbol": "9910",
-          "Name": "豐泰",
-          "Streak": 17,
-          "Return": 2.04
-        },
-        {
-          "Symbol": "3014",
-          "Name": "聯陽",
-          "Streak": 14,
-          "Return": 2.88
-        },
-        {
-          "Symbol": "2303",
-          "Name": "聯電",
-          "Streak": 13,
-          "Return": 0.0
-        },
-        {
-          "Symbol": "3026",
-          "Name": "禾伸堂",
-          "Streak": 13,
-          "Return": -1.54
-        },
-        {
-          "Symbol": "1303",
-          "Name": "南亞",
-          "Streak": 12,
-          "Return": -1.73
-        },
-        {
-          "Symbol": "2393",
-          "Name": "億光",
-          "Streak": 12,
-          "Return": -2.2
-        }
-      ],
-      "AvgReturn": -1.4,
-      "WinRate": 30.0,
-      "Scored": 10
-    },
-    {
-      "Signal": "ForeignBuy",
-      "Label": "外資連買",
-      "SignalDate": "20260922",
-      "EvalDate": "20260923",
-      "Stocks": [
-        {
-          "Symbol": "9919",
-          "Name": "康那香",
-          "Streak": 20,
-          "Return": 0.0
-        },
-        {
-          "Symbol": "00898",
-          "Name": "國泰基因免疫革命",
-          "Streak": 16,
-          "Return": 2.26
-        },
-        {
-          "Symbol": "2412",
-          "Name": "中華電",
-          "Streak": 16,
-          "Return": 0.34
-        },
-        {
-          "Symbol": "3666",
-          "Name": "光耀",
-          "Streak": 12,
-          "Return": 0.2
-        },
-        {
-          "Symbol": "2380",
-          "Name": "虹光",
-          "Streak": 11,
-          "Return": 1.21
-        },
-        {
-          "Symbol": "2820",
-          "Name": "華票",
-          "Streak": 11,
-          "Return": -0.29
-        },
-        {
-          "Symbol": "2883B",
-          "Name": "凱基金乙特",
-          "Streak": 11,
-          "Return": 0.35
-        },
-        {
-          "Symbol": "6526",
-          "Name": "達發",
-          "Streak": 11,
-          "Return": 9.95
-        },
-        {
-          "Symbol": "8227",
-          "Name": "巨有科技",
-          "Streak": 11,
-          "Return": 1.64
-        },
-        {
-          "Symbol": "8464",
-          "Name": "億豐",
-          "Streak": 11,
-          "Return": -0.13
-        }
-      ],
-      "AvgReturn": 1.55,
-      "WinRate": 70.0,
       "Scored": 10
     }
   ]
