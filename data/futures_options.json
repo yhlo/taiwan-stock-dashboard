@@ -1,18 +1,33 @@
 {
-  "Date": "20261223",
+  "Date": "20261224",
   "Settlement": {
     "IsSettlementWeek": false,
     "SettlementDate": null
   },
   "Options": {
-    "Date": "20261223",
-    "ActiveMonth": "202612W4",
-    "MaxCallStrike": 42900,
-    "MaxCallOI": 12625,
-    "MaxPutStrike": 37000,
-    "MaxPutOI": 3520
+    "Date": "20261224",
+    "ActiveMonth": "202612F4",
+    "MaxCallStrike": 36800,
+    "MaxCallOI": 4008,
+    "MaxPutStrike": 36000,
+    "MaxPutOI": 2697
   },
   "FuturesHistory": [
+    {
+      "Date": "20261224",
+      "Foreign_Net": -99484,
+      "Trust_Net": 98617,
+      "Dealer_Net": -2671,
+      "Total_Net": -3538,
+      "MTX_Foreign_Net": 1387,
+      "MTX_Trust_Net": -36,
+      "MTX_Dealer_Net": -6450,
+      "MTX_Total_Net": -5099,
+      "TMF_Foreign_Net": 14450,
+      "TMF_Trust_Net": 0,
+      "TMF_Dealer_Net": -30144,
+      "TMF_Total_Net": -15694
+    },
     {
       "Date": "20261223",
       "Foreign_Net": -98603,
@@ -297,29 +312,9 @@
       "TMF_Trust_Net": 0,
       "TMF_Dealer_Net": -36209,
       "TMF_Total_Net": -38628
-    },
-    {
-      "Date": "20261126",
-      "Foreign_Net": -106275,
-      "Trust_Net": 104920,
-      "Dealer_Net": -2410,
-      "Total_Net": -3765,
-      "MTX_Foreign_Net": -647,
-      "MTX_Trust_Net": -40,
-      "MTX_Dealer_Net": 1554,
-      "MTX_Total_Net": 867,
-      "TMF_Foreign_Net": -1332,
-      "TMF_Trust_Net": 0,
-      "TMF_Dealer_Net": -33041,
-      "TMF_Total_Net": -34373
     }
   ],
   "IndexHistory": [
-    {
-      "Date": "20261126",
-      "Close": 39151.80859375,
-      "Volume": 3998400
-    },
     {
       "Date": "20261127",
       "Close": 39308.078125,
@@ -404,6 +399,21 @@
       "Date": "20261221",
       "Close": 39520.69140625,
       "Volume": 4225000
+    },
+    {
+      "Date": "20261222",
+      "Close": 38667.48828125,
+      "Volume": 3956000
+    },
+    {
+      "Date": "20261223",
+      "Close": 37271.12890625,
+      "Volume": 4008400
+    },
+    {
+      "Date": "20261224",
+      "Close": 38040.01953125,
+      "Volume": null
     }
   ]
 }
