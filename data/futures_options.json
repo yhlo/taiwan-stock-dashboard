@@ -4,14 +4,7 @@
     "IsSettlementWeek": false,
     "SettlementDate": null
   },
-  "Options": {
-    "Date": "20261224",
-    "ActiveMonth": "202612F4",
-    "MaxCallStrike": 36800,
-    "MaxCallOI": 4008,
-    "MaxPutStrike": 36000,
-    "MaxPutOI": 2697
-  },
+  "Options": null,
   "FuturesHistory": [
     {
       "Date": "20261224",
@@ -409,6 +402,11 @@
       "Date": "20261223",
       "Close": 37271.12890625,
       "Volume": 4008400
+    },
+    {
+      "Date": "20261224",
+      "Close": 38040.01953125,
+      "Volume": 3445000
     }
   ]
 }
