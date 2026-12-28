@@ -1,6 +1,6 @@
 {
   "Date": "20261228",
-  "GeneratedAt": "2026-12-28T08:56:00+08:00",
+  "GeneratedAt": "2026-12-28T09:35:58+08:00",
   "UsMarkets": [
     {
       "Name": "道瓊工業",
@@ -31,11 +31,11 @@
     "Close": 348.11,
     "ChangePct": -0.5,
     "Date": "20261224",
-    "FxRate": 33.022,
-    "ImpliedTwd": 2299.1,
+    "FxRate": 33.032,
+    "ImpliedTwd": 2299.8,
     "TwClose": 2120.0,
     "TwCloseDate": "20261224",
-    "PremiumPct": 8.45
+    "PremiumPct": 8.48
   },
   "NightSession": null,
   "Chips": {
