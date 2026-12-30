@@ -1,161 +1,152 @@
 {
-  "Date": "20261229",
-  "GeneratedAt": "2026-12-29T11:57:18+08:00",
+  "Date": "20261230",
+  "GeneratedAt": "2026-12-30T09:50:17+08:00",
   "UsMarkets": [
     {
       "Name": "道瓊工業",
-      "Close": 50481.92,
-      "ChangePct": -0.11,
-      "Date": "20261228"
+      "Close": 50455.94,
+      "ChangePct": -0.05,
+      "Date": "20261229"
     },
     {
       "Name": "那斯達克",
-      "Close": 25090.63,
-      "ChangePct": -0.38,
-      "Date": "20261228"
+      "Close": 24936.33,
+      "ChangePct": -0.61,
+      "Date": "20261229"
     },
     {
       "Name": "標普500",
-      "Close": 7418.97,
-      "ChangePct": -0.16,
-      "Date": "20261228"
+      "Close": 7393.4,
+      "ChangePct": -0.34,
+      "Date": "20261229"
     },
     {
       "Name": "費城半導體",
-      "Close": 9825.07,
-      "ChangePct": 0.84,
-      "Date": "20261228"
+      "Close": 9634.8,
+      "ChangePct": -1.94,
+      "Date": "20261229"
     }
   ],
-  "Adr": {
-    "Close": 348.03,
-    "ChangePct": -0.02,
-    "Date": "20261228",
-    "FxRate": 33.068,
-    "ImpliedTwd": 2301.7,
-    "TwClose": 2120.0,
-    "TwCloseDate": "20261228",
-    "PremiumPct": 8.57
-  },
+  "Adr": null,
   "NightSession": null,
   "Chips": {
     "ForeignFuturesNet": {
-      "Date": "20261228",
-      "Net": -98632,
-      "Change": 852
+      "Date": "20261229",
+      "Net": -101994,
+      "Change": -3362
     },
     "OptionLevels": {
-      "Resistance": 38000,
-      "ResistanceOI": 5153,
+      "Resistance": 39600,
+      "ResistanceOI": 4243,
       "Support": 37000,
-      "SupportOI": 3907,
-      "ActiveMonth": "202612F4"
+      "SupportOI": 3379,
+      "ActiveMonth": "202612W5"
     },
-    "ChipDate": "20261228",
+    "ChipDate": "20261229",
     "ForeignBuyStreak": [
       {
         "Symbol": "6579",
         "Name": "研揚",
-        "Streak": 19,
-        "Close": 164.0,
-        "Change": -4.0
+        "Streak": 20,
+        "Close": 168.0,
+        "Change": 4.0
       },
       {
         "Symbol": "8436",
         "Name": "大江",
-        "Streak": 17,
-        "Close": 94.5,
-        "Change": -0.2
-      },
-      {
-        "Symbol": "1215",
-        "Name": "卜蜂",
-        "Streak": 15,
-        "Close": 108.5,
-        "Change": 0.5
+        "Streak": 18,
+        "Close": 96.3,
+        "Change": 1.8
       },
       {
         "Symbol": "2912",
         "Name": "統一超",
-        "Streak": 15,
-        "Close": 200.5,
-        "Change": -1.0
+        "Streak": 16,
+        "Close": 202.0,
+        "Change": 1.5
       },
       {
         "Symbol": "3293",
         "Name": "鈊象",
-        "Streak": 15,
-        "Close": 795.0,
-        "Change": -8.0
+        "Streak": 16,
+        "Close": 818.0,
+        "Change": 23.0
+      },
+      {
+        "Symbol": "6869",
+        "Name": "雲豹能源",
+        "Streak": 16,
+        "Close": 58.8,
+        "Change": 2.6
       }
     ],
     "TrustBuyStreak": [
       {
-        "Symbol": "2395",
-        "Name": "研華",
-        "Streak": 18,
-        "Close": 806.0,
-        "Change": -1.0
-      },
-      {
-        "Symbol": "3260",
-        "Name": "威剛",
-        "Streak": 17,
-        "Close": 328.0,
-        "Change": -10.0
-      },
-      {
         "Symbol": "6446",
         "Name": "藥華藥",
-        "Streak": 16,
-        "Close": 1445.0,
-        "Change": 5.0
+        "Streak": 17,
+        "Close": 1460.0,
+        "Change": 15.0
       },
       {
         "Symbol": "2382",
         "Name": "廣達",
-        "Streak": 14,
-        "Close": 295.5,
-        "Change": -0.5
+        "Streak": 15,
+        "Close": 292.0,
+        "Change": -3.5
       },
       {
         "Symbol": "2451",
         "Name": "創見",
-        "Streak": 13,
-        "Close": 298.0,
-        "Change": 0.5
+        "Streak": 14,
+        "Close": 301.5,
+        "Change": 3.5
+      },
+      {
+        "Symbol": "2606",
+        "Name": "裕民",
+        "Streak": 14,
+        "Close": 67.1,
+        "Change": 0.1
+      },
+      {
+        "Symbol": "3702",
+        "Name": "大聯大",
+        "Streak": 14,
+        "Close": 91.7,
+        "Change": -3.6
       }
     ],
     "TrustFreshBuys": [
       {
-        "Symbol": "2356",
-        "Name": "英業達",
-        "Shares": 7691141,
-        "Close": 40.65
+        "Symbol": "6505",
+        "Name": "台塑化",
+        "Shares": 2012995,
+        "Close": 78.0
       },
       {
-        "Symbol": "2353",
-        "Name": "宏碁",
-        "Shares": 5491066,
-        "Close": 29.2
+        "Symbol": "1815",
+        "Name": "富喬",
+        "Shares": 1873000,
+        "Close": 88.6
       },
       {
-        "Symbol": "4938",
-        "Name": "和碩",
-        "Shares": 5106882,
-        "Close": 89.2
+        "Symbol": "2317",
+        "Name": "鴻海",
+        "Shares": 1189994,
+        "Close": 229.0
       },
       {
-        "Symbol": "5347",
-        "Name": "世界",
-        "Shares": 4484948,
-        "Close": 113.0
+        "Symbol": "1519",
+        "Name": "華城",
+        "Shares": 755000,
+        "Close": 671.0
       },
       {
-        "Symbol": "2883",
-        "Name": "凱基金",
-        "Shares": 3426812,
-        "Close": 28.4
+        "Symbol": "4174",
+        "Name": "浩鼎",
+        "Shares": 700000,
+        "Close": 171.5
       }
     ]
   },
